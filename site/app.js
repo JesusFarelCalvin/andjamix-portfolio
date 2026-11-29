@@ -481,4 +481,11 @@
   window.addEventListener("resize", buildScrollTrack);
   loadFilm();
   requestAnimationFrame(tick);
+
+  // ---------- 7. PWA SERVICE WORKER ----------
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("sw.js").catch(() => {});
+    });
+  }
 })();

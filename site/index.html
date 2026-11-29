@@ -240,10 +240,30 @@
     </div>
   </div>
 
+  <!-- PWA Install Invitation -->
+  <div id="pwa-install" class="pwa-install" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pwa-install-title">
+    <div class="pwa-install-card">
+      <button id="pwa-install-close" class="pwa-install-close" aria-label="Close">&times;</button>
+      <img src="icons/icon-192.png" alt="Andjamix app icon" class="pwa-install-icon" width="72" height="72" />
+      <h3 id="pwa-install-title" class="pwa-install-title">Install Andjamix</h3>
+      <p class="pwa-install-text">Get the Andjamix experience directly on your device. Quick access, a dedicated app experience and offline support.</p>
+      <div class="pwa-install-actions">
+        <button id="pwa-install-primary" class="pwa-install-primary">Install App</button>
+        <button id="pwa-install-secondary" class="pwa-install-secondary">Maybe Later</button>
+      </div>
+      <div id="pwa-install-help" class="pwa-install-help" hidden></div>
+    </div>
+  </div>
+  <button id="pwa-install-fab" class="pwa-install-fab" hidden aria-label="Install Andjamix">
+    <img src="icons/icon-192.png" alt="" width="20" height="20" />
+    <span>Install Andjamix</span>
+  </button>
+
   <!-- Scroll Spacer Track -->
   <div id="scroll-track" aria-hidden="true"></div>
 
   <script src="config.js"></script>
   <script src="app.js"></script>
+  <script src="pwa-install.js"></script>
 </body>
 </html>

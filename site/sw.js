@@ -1,11 +1,12 @@
 /* Andjamix Portfolio — Service Worker */
-const CACHE = "andjamix-v1";
+const CACHE = "andjamix-v2";
 const SHELL = [
   "/",
   "/index.html",
   "/style.css",
   "/app.js",
   "/config.js",
+  "/pwa-install.js",
   "/favicon.svg",
   "/manifest.webmanifest",
   "/icons/icon-192.png",

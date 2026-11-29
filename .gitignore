@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Local Netlify state (contains local site link, not for source control)
+.netlify/
+
+# Local QA / join-check frames (build artifacts, not source)
+checks/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Environment / secrets (defensive; none expected in this project)
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+credentials*.json
+secrets*.json
